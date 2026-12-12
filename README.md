@@ -1,6 +1,6 @@
 # Glaubenswissen
 
-Lektionen über Jesus, die Bibel und das Evangelium, 137 Bibelgeschichten mit Links zu Hoffnung für alle, eine Themensuche und ein Baukasten für Predigt-Einleitungen.
+Lektionen über Jesus, die Bibel und das Evangelium, 139 Bibelgeschichten mit Links zu Hoffnung für alle, eine Themensuche und ein Baukasten für Predigt-Einleitungen.
 
 ## Aufbau
 - `index.html`, `manifest.webmanifest`, `sw.js`, Icons: die fertige Website (wird von GitHub Pages ausgeliefert)
